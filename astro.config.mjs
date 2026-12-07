@@ -6,13 +6,15 @@ import tailwindcss from '@tailwindcss/vite';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import rehypeExternalLinks from 'rehype-external-links';
+import remarkSingleLineDisplayMath from './src/lib/remarkSingleLineDisplayMath.mjs';
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://formalrag.com',
   integrations: [react(), mdx()],
   markdown: {
-    remarkPlugins: [remarkMath],
+    // remarkSingleLineDisplayMath must follow remarkMath: it rewrites the nodes remarkMath creates.
+    remarkPlugins: [remarkMath, remarkSingleLineDisplayMath],
     rehypePlugins: [
       rehypeKatex,
       [rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }],
