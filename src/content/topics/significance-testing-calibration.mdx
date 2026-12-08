@@ -23,7 +23,7 @@ modality:
   - "text"
   - "audio"
 rigorFlag: "Three honesty flags hold this topic together. (1) Production drift monitoring is ONLINE — you re-test as each window of traffic arrives — so a fixed-n KS or PSI p-value is invalid under continuous peeking (the optional-stopping problem), and the PSI traffic-light thresholds of 0.1 and 0.25 are industry heuristics from credit-risk model monitoring, not a calibrated test; PSI has no canonical academic derivation and on only forty queries its value is noisy. The principled fix is anytime-valid inference (confidence sequences and e-values), named here as a forward connection, not built. (2) The paired t-test's normality is only approximate: the per-query metric differences are bounded and skewed, so we cross-check it with the permutation (sign-flip randomization) test, which is exact under exchangeability, and the bootstrap, which assumes neither — all three agree on the p-value. (3) Calibration is necessarily a POOLED, cross-query object — ten documents per query is far too sparse for a per-query reliability diagram — so the reliability curve mixes queries, and cross-query score incomparability is itself part of the miscalibration; the isotonic-versus-Platt advantage is sensitive to in-sample overfit, which we guard with a held-out split. Relevance is a synthetic-vMF MaxSim oracle, not human judgment, and every number is owned by a tested notebook."
-videoId: null
+videoId: "lEOwbuw6JBQ"
 notebookPath: "notebooks/significance-testing-calibration/01_significance_testing_calibration.ipynb"
 githubUrl: "https://github.com/jonx0037/formalRAG/blob/main/src/content/topics/significance-testing-calibration.mdx"
 datePublished: 2026-06-22
