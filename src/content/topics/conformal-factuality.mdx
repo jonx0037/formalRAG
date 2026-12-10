@@ -24,7 +24,7 @@ modality:
   - "text"
   - "pdf"
 rigorFlag: "Every guarantee here is MARGINAL, not conditional — averaged over the claim and query draw, with no per-query or per-domain promise; distribution-free CONDITIONAL coverage is impossible at finite informative-set size (formalML's conformal-prediction proves this via Foygel Barber et al. 2021). It rests on EXCHANGEABILITY of the calibration and test claims, which intra-answer dependence (claims share a context and a generation) and query drift both stress, and which covariate shift breaks outright — the weighted repair restores coverage only when the likelihood ratio is KNOWN, which in practice must itself be estimated. Conformal risk control bounds the EXPECTED loss over the calibration draw, not with high probability: a single calibration set can realize a false-claim rate above the target (on this corpus the α = 0.20 setting realizes 0.205); the high-probability alternative is the risk-controlling prediction set of Bates et al. 2021, named here, not built. And 'faithful' means faithful UNDER THE SYNTHETIC JUDGE ORACLE — the whole construction inherits the llm-as-judge-ragas synthetic-oracle caveat: the guarantee is distribution-free with respect to the data, conditional on the judge, whose own bias and irreducible variance floor lower-bound the attainable error. Relevance is a synthetic-vMF MaxSim oracle, not human judgment, and a tested notebook owns every number."
-videoId: null
+videoId: "pIlmpDlLRV4"
 notebookPath: "notebooks/conformal-factuality/01_conformal_factuality.ipynb"
 githubUrl: "https://github.com/jonx0037/formalRAG/blob/main/src/content/topics/conformal-factuality.mdx"
 datePublished: 2026-06-23
